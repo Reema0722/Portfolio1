@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    padding-top: 110px;
+}
+.navbar{
+    height: 110px;
+}
+.navbar-brand{
+    display: flex;
+    align-items: center;
+}
+.navbar-brand img{
+    height: 120px;
+}
+
+.carousel-item img{
+    height: 85vh;
+    object-fit:cover;
+}
+
+.card-img-top{
+    height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+.cakes-desc {
+  font-size: 14px;
+  color: #555;
+}
+.brownie-desc {
+  font-size: 14px;
+  color: #555;
+}
+.pastry-desc {
+  font-size: 14px;
+  color: #555;
+}
+.chocolates-desc {
+  font-size: 14px;
+  color: #555;
+}
+.desserts-desc {
+  font-size: 14px;
+  color: #555;
+}
+.beverages-desc {
+  font-size: 14px;
+  color: #555;
+}
+.dropdown-menu{
+    font-weight: bold;
+}
+
+/* Mobile Responsive */
+@media (max-width:768px){
+
+    .navbar{
+        height: auto;
+    }
+    .navbar-brand img{
+    height: 100px;
+    }
+    .carousel-item img{
+    height: 50vh;
+    }
+}
